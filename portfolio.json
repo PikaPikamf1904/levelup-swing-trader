@@ -1,6 +1,6 @@
 {
   "starting_cash": 100000.0,
-  "cash": 26527.790000000023,
+  "cash": 14529.620000000023,
   "max_positions": 8,
   "position_size_pct": 0.12,
   "stop_loss_pct": 0.08,
@@ -72,6 +72,13 @@
       "entry_price": 424.39,
       "shares": 28,
       "entry_score": 72.65
+    },
+    {
+      "symbol": "TSLA",
+      "entry_date": "2026-12-01",
+      "entry_price": 413.73,
+      "shares": 29,
+      "entry_score": 74.67
     }
   ],
   "closed_trades": [
