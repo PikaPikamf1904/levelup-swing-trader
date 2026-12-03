@@ -1,6 +1,6 @@
 {
   "starting_cash": 100000.0,
-  "cash": 14529.620000000023,
+  "cash": 26322.520000000026,
   "max_positions": 8,
   "position_size_pct": 0.12,
   "stop_loss_pct": 0.08,
@@ -44,13 +44,6 @@
       "entry_price": 123.51,
       "shares": 97,
       "entry_score": 76.6
-    },
-    {
-      "symbol": "AAPL",
-      "entry_date": "2026-11-05",
-      "entry_price": 349.51,
-      "shares": 34,
-      "entry_score": 83.49
     },
     {
       "symbol": "HD",
@@ -795,6 +788,17 @@
       "shares": 8,
       "pnl": -121.68,
       "pnl_pct": -1.08,
+      "reason": "score breakdown"
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-11-05",
+      "exit_date": "2026-12-03",
+      "entry_price": 349.51,
+      "exit_price": 346.85,
+      "shares": 34,
+      "pnl": -90.44,
+      "pnl_pct": -0.76,
       "reason": "score breakdown"
     }
   ]
