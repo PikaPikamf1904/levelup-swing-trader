@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03T22:15:44.059116+00:00",
+  "date": "2026-12-04T11:40:36.479837+00:00",
   "total_value": 100127.32,
   "cash": 26322.52,
   "invested": 73804.8,
@@ -13,7 +13,7 @@
       "rsi14": 59.15,
       "momentum_20d": 23.59,
       "momentum_60d": 16.83,
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.73,
       "trend_score": 40.0,
       "learning_bonus": -2.87,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
@@ -26,7 +26,7 @@
       "rsi14": 51.33,
       "momentum_20d": 2.78,
       "momentum_60d": 21.37,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.75,
       "trend_score": 40.0,
       "learning_bonus": 0.0,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
@@ -39,7 +39,7 @@
       "rsi14": 56.78,
       "momentum_20d": 1.83,
       "momentum_60d": 17.19,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.76,
       "trend_score": 32.0,
       "learning_bonus": 6.63,
       "reason": "above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
@@ -52,7 +52,7 @@
       "rsi14": 56.57,
       "momentum_20d": 1.66,
       "momentum_60d": 17.95,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.81,
       "trend_score": 32.0,
       "learning_bonus": 6.11,
       "reason": "above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
@@ -91,7 +91,7 @@
       "rsi14": 49.62,
       "momentum_20d": -1.32,
       "momentum_60d": 19.21,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.59,
       "trend_score": 28.0,
       "learning_bonus": 4.35,
       "reason": "above 50-day trend, short trend rising, medium trend rising, positive 60-day momentum, RSI in healthy swing zone"
@@ -104,22 +104,22 @@
       "rsi14": 43.04,
       "momentum_20d": 1.92,
       "momentum_60d": 23.86,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.84,
       "trend_score": 20.0,
       "learning_bonus": 1.72,
       "reason": "above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum, controlled volatility"
     },
     {
       "symbol": "AAPL",
-      "score": 41.19,
+      "score": 41.06,
       "recommendation": "Avoid",
       "close": 346.85,
       "rsi14": 40.84,
       "momentum_20d": 0.78,
       "momentum_60d": 6.21,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.75,
       "trend_score": 28.0,
-      "learning_bonus": 0.37,
+      "learning_bonus": 0.24,
       "reason": "above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum, positive 60-day momentum"
     },
     {
