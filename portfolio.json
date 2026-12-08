@@ -1,6 +1,6 @@
 {
   "starting_cash": 100000.0,
-  "cash": 14929.960000000026,
+  "cash": 37800.28000000003,
   "max_positions": 8,
   "position_size_pct": 0.12,
   "stop_loss_pct": 0.08,
@@ -39,13 +39,6 @@
       "entry_score": 76.44
     },
     {
-      "symbol": "WMT",
-      "entry_date": "2026-10-31",
-      "entry_price": 123.51,
-      "shares": 97,
-      "entry_score": 76.6
-    },
-    {
       "symbol": "HD",
       "entry_date": "2026-11-06",
       "entry_price": 349.94,
@@ -65,13 +58,6 @@
       "entry_price": 424.39,
       "shares": 28,
       "entry_score": 72.65
-    },
-    {
-      "symbol": "TSLA",
-      "entry_date": "2026-12-01",
-      "entry_price": 413.73,
-      "shares": 29,
-      "entry_score": 74.67
     },
     {
       "symbol": "LLY",
@@ -807,6 +793,28 @@
       "pnl": -90.44,
       "pnl_pct": -0.76,
       "reason": "score breakdown"
+    },
+    {
+      "symbol": "WMT",
+      "entry_date": "2026-10-31",
+      "exit_date": "2026-12-08",
+      "entry_price": 123.51,
+      "exit_price": 125.72,
+      "shares": 97,
+      "pnl": 214.37,
+      "pnl_pct": 1.79,
+      "reason": "score breakdown"
+    },
+    {
+      "symbol": "TSLA",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-08",
+      "entry_price": 413.73,
+      "exit_price": 368.12,
+      "shares": 29,
+      "pnl": -1322.69,
+      "pnl_pct": -11.02,
+      "reason": "stop loss"
     }
   ]
 }
