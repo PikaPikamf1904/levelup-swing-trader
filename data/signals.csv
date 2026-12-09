@@ -1,23 +1,23 @@
 symbol,score,recommendation,close,rsi14,momentum_20d,momentum_60d,volume_ratio,trend_score,learning_bonus,reason
-MA,82.57,Strong Watch / Sim Buy,674.55,56.01,2.86,17.43,0.93,40.0,6.11,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
-V,81.73,Strong Watch / Sim Buy,433.56,55.0,2.7,15.53,0.62,40.0,6.63,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
-LLY,71.36,Neutral Watch,1428.54,49.42,1.17,25.5,0.9,32.0,1.72,"above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
-HD,68.09,Neutral Watch,352.2,54.49,-0.35,13.29,0.93,40.0,-1.54,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 60-day momentum"
-COST,55.62,Avoid,1096.73,42.38,2.87,19.35,0.65,32.0,0.0,"above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
-AAPL,52.84,Avoid,349.46,46.19,-0.35,4.92,0.71,28.0,0.24,"above 50-day trend, short trend rising, medium trend rising, positive 60-day momentum, RSI in healthy swing zone"
-PLTR,51.38,Avoid,177.56,62.04,4.94,2.45,0.7,20.0,6.99,"above 20-day trend, short trend rising, positive 20-day momentum, positive 60-day momentum, RSI in healthy swing zone"
-WMT,49.57,Avoid,125.72,42.94,0.05,15.25,0.89,28.0,4.35,"above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum, positive 60-day momentum"
-META,37.77,Avoid,650.6,55.61,1.44,-2.25,1.05,20.0,0.88,"above 20-day trend, short trend rising, positive 20-day momentum, RSI in healthy swing zone"
-TSLA,36.03,Avoid,368.12,46.91,-2.63,2.55,2.15,16.0,-2.87,"short trend rising, medium trend rising, positive 60-day momentum, RSI in healthy swing zone, volume confirmation"
-GOOGL,33.04,Avoid,287.75,52.17,-0.14,-17.64,0.67,20.0,0.0,"above 20-day trend, short trend rising, RSI in healthy swing zone, controlled volatility"
-AMZN,23.61,Avoid,255.26,48.39,-4.37,0.68,0.65,8.0,-2.43,"medium trend rising, positive 60-day momentum, RSI in healthy swing zone, controlled volatility"
-QQQ,12.19,Avoid,644.16,45.42,-5.18,-9.17,0.71,0.0,-0.05,"RSI in healthy swing zone, controlled volatility"
-SPY,0.32,Avoid,721.14,42.72,-4.19,-5.22,0.64,0.0,-0.88,controlled volatility
-NVDA,0.0,Avoid,130.87,39.39,-26.75,-37.96,0.84,0.0,0.37,"weak RSI, high volatility"
-MSFT,0.0,Avoid,458.57,23.44,-15.89,-9.27,0.8,0.0,1.44,"weak RSI, controlled volatility"
-AVGO,0.0,Avoid,310.22,43.27,-2.9,-10.01,0.73,0.0,-3.12,high volatility
-NFLX,0.0,Avoid,58.98,43.56,-7.77,-26.57,0.94,0.0,-2.38,controlled volatility
-CRM,0.0,Avoid,180.21,25.84,-16.16,-30.54,0.77,0.0,4.08,"weak RSI, controlled volatility"
-AMD,0.0,Avoid,428.69,39.73,-15.71,-13.12,0.52,0.0,1.32,"weak RSI, high volatility"
-UNH,0.0,Avoid,358.6,30.21,-9.81,-6.51,0.57,0.0,1.59,weak RSI
-JPM,0.0,Avoid,314.78,28.54,-7.98,-10.1,0.76,0.0,3.64,"weak RSI, controlled volatility"
+V,83.3,Strong Watch / Sim Buy,437.47,65.86,3.42,16.47,0.71,40.0,6.63,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
+MA,82.96,Strong Watch / Sim Buy,677.43,66.9,2.82,18.17,0.69,40.0,6.11,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
+LLY,77.15,Watch / Buy Candidate,1424.1,51.65,-0.57,25.35,0.84,40.0,1.72,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 60-day momentum"
+AAPL,68.58,Neutral Watch,354.05,52.26,1.59,6.85,0.92,40.0,0.24,"above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
+META,66.36,Neutral Watch,660.62,59.58,3.0,-1.44,1.15,32.0,0.88,"above 20-day trend, above 50-day trend, short trend rising, positive 20-day momentum, RSI in healthy swing zone"
+WMT,65.58,Neutral Watch,126.31,46.77,0.61,16.86,0.75,28.0,4.62,"above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum, positive 60-day momentum"
+PLTR,63.05,Neutral Watch,184.42,68.74,9.24,6.87,0.83,32.0,6.99,"above 20-day trend, above 50-day trend, short trend rising, positive 20-day momentum, positive 60-day momentum"
+HD,56.16,Avoid,348.43,59.92,-0.73,14.06,0.62,28.0,-1.54,"above 50-day trend, short trend rising, medium trend rising, positive 60-day momentum, RSI in healthy swing zone"
+AMZN,50.01,Avoid,259.43,50.95,-4.22,4.43,0.71,32.0,-2.43,"above 20-day trend, above 50-day trend, medium trend rising, positive 60-day momentum, RSI in healthy swing zone"
+TSLA,34.09,Avoid,364.7,45.97,-3.97,2.28,1.21,16.0,-3.31,"short trend rising, medium trend rising, positive 60-day momentum, RSI in healthy swing zone, volume confirmation"
+COST,32.87,Avoid,1085.86,39.81,1.85,20.47,0.63,20.0,0.0,"above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum, weak RSI"
+GOOGL,20.26,Avoid,284.55,52.35,-0.98,-17.52,0.9,8.0,0.0,"short trend rising, RSI in healthy swing zone, controlled volatility"
+SPY,15.53,Avoid,724.36,46.76,-3.41,-4.36,0.57,0.0,-0.88,"RSI in healthy swing zone, controlled volatility"
+QQQ,14.35,Avoid,649.73,48.13,-3.71,-7.78,0.61,0.0,-0.05,"RSI in healthy swing zone, controlled volatility"
+NFLX,3.61,Avoid,59.46,49.16,-6.01,-23.67,0.8,0.0,-2.38,"RSI in healthy swing zone, controlled volatility"
+MSFT,0.0,Avoid,476.88,37.61,-10.56,-4.07,1.0,0.0,1.44,"weak RSI, controlled volatility"
+NVDA,0.0,Avoid,129.86,39.28,-23.11,-38.79,0.61,0.0,0.37,"weak RSI, high volatility"
+AMD,0.0,Avoid,418.96,38.79,-18.68,-16.91,0.49,0.0,1.32,"weak RSI, high volatility"
+CRM,0.0,Avoid,183.38,39.78,-14.1,-28.27,0.64,0.0,4.08,weak RSI
+AVGO,0.0,Avoid,312.04,41.09,-6.01,-8.03,0.81,0.0,-3.12,
+UNH,0.0,Avoid,361.58,37.85,-10.75,-3.82,0.69,0.0,1.59,weak RSI
+JPM,0.0,Avoid,311.53,31.42,-8.93,-11.62,1.47,0.0,3.64,"weak RSI, volume confirmation, controlled volatility"
