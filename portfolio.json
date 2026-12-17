@@ -1,6 +1,6 @@
 {
   "starting_cash": 100000.0,
-  "cash": 73157.86000000003,
+  "cash": 84725.38000000003,
   "max_positions": 8,
   "position_size_pct": 0.12,
   "stop_loss_pct": 0.08,
@@ -31,13 +31,6 @@
     "SPY"
   ],
   "positions": [
-    {
-      "symbol": "MA",
-      "entry_date": "2026-11-26",
-      "entry_price": 659.97,
-      "shares": 18,
-      "entry_score": 72.78
-    },
     {
       "symbol": "V",
       "entry_date": "2026-11-26",
@@ -826,6 +819,17 @@
       "shares": 8,
       "pnl": -612.72,
       "pnl_pct": -5.38,
+      "reason": "score breakdown"
+    },
+    {
+      "symbol": "MA",
+      "entry_date": "2026-11-26",
+      "exit_date": "2026-12-17",
+      "entry_price": 659.97,
+      "exit_price": 642.64,
+      "shares": 18,
+      "pnl": -311.94,
+      "pnl_pct": -2.63,
       "reason": "score breakdown"
     }
   ]
