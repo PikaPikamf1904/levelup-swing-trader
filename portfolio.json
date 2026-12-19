@@ -1,6 +1,6 @@
 {
   "starting_cash": 100000.0,
-  "cash": 72842.58000000003,
+  "cash": 60945.48000000003,
   "max_positions": 8,
   "position_size_pct": 0.12,
   "stop_loss_pct": 0.08,
@@ -44,6 +44,13 @@
       "entry_price": 194.8,
       "shares": 61,
       "entry_score": 73.68
+    },
+    {
+      "symbol": "AMZN",
+      "entry_date": "2026-12-19",
+      "entry_price": 264.38,
+      "shares": 45,
+      "entry_score": 73.07
     }
   ],
   "closed_trades": [
