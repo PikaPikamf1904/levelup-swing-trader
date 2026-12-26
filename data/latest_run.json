@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25T03:20:19.712746+00:00",
+  "date": "2026-12-26T03:17:10.996525+00:00",
   "total_value": 99289.14,
   "cash": 26329.48,
   "invested": 72959.66,
@@ -7,130 +7,130 @@
   "top_signals": [
     {
       "symbol": "V",
-      "score": 80.45,
+      "score": 88.72,
       "recommendation": "Strong Watch / Sim Buy",
       "close": 447.41,
-      "rsi14": 63.31,
-      "momentum_20d": 4.16,
-      "momentum_60d": 24.33,
-      "volume_ratio": 0.32,
-      "trend_score": 32.0,
+      "rsi14": 61.7,
+      "momentum_20d": 4.35,
+      "momentum_60d": 24.05,
+      "volume_ratio": 0.0,
+      "trend_score": 40.0,
       "learning_bonus": 6.63,
-      "reason": "above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
+      "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
     },
     {
       "symbol": "MA",
-      "score": 75.52,
+      "score": 76.21,
       "recommendation": "Watch / Buy Candidate",
       "close": 685.49,
-      "rsi14": 59.42,
-      "momentum_20d": 2.78,
-      "momentum_60d": 24.63,
-      "volume_ratio": 0.34,
+      "rsi14": 56.36,
+      "momentum_20d": 3.27,
+      "momentum_60d": 24.12,
+      "volume_ratio": 0.0,
       "trend_score": 32.0,
       "learning_bonus": 3.63,
       "reason": "above 20-day trend, above 50-day trend, medium trend rising, positive 20-day momentum, positive 60-day momentum"
     },
     {
-      "symbol": "AMZN",
-      "score": 67.92,
-      "recommendation": "Neutral Watch",
-      "close": 274.21,
-      "rsi14": 72.0,
-      "momentum_20d": 7.91,
-      "momentum_60d": 10.47,
-      "volume_ratio": 0.35,
-      "trend_score": 40.0,
-      "learning_bonus": -2.43,
-      "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
-    },
-    {
       "symbol": "PLTR",
-      "score": 64.71,
+      "score": 71.16,
       "recommendation": "Neutral Watch",
       "close": 208.16,
-      "rsi14": 75.81,
-      "momentum_20d": 20.9,
-      "momentum_60d": 9.53,
-      "volume_ratio": 0.38,
+      "rsi14": 76.28,
+      "momentum_20d": 23.62,
+      "momentum_60d": 10.28,
+      "volume_ratio": 0.0,
       "trend_score": 40.0,
       "learning_bonus": 6.99,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
     },
     {
+      "symbol": "AMZN",
+      "score": 64.35,
+      "recommendation": "Neutral Watch",
+      "close": 274.21,
+      "rsi14": 71.53,
+      "momentum_20d": 5.98,
+      "momentum_60d": 9.02,
+      "volume_ratio": 0.0,
+      "trend_score": 40.0,
+      "learning_bonus": -2.43,
+      "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
+    },
+    {
       "symbol": "META",
-      "score": 59.79,
+      "score": 59.61,
       "recommendation": "Avoid",
       "close": 736.89,
-      "rsi14": 78.27,
-      "momentum_20d": 17.16,
-      "momentum_60d": 1.51,
-      "volume_ratio": 0.38,
+      "rsi14": 75.12,
+      "momentum_20d": 16.33,
+      "momentum_60d": 1.21,
+      "volume_ratio": 0.0,
       "trend_score": 40.0,
       "learning_bonus": 0.88,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
     },
     {
+      "symbol": "WMT",
+      "score": 58.3,
+      "recommendation": "Avoid",
+      "close": 124.71,
+      "rsi14": 46.11,
+      "momentum_20d": -4.09,
+      "momentum_60d": 19.61,
+      "volume_ratio": 0.0,
+      "trend_score": 24.0,
+      "learning_bonus": 4.62,
+      "reason": "above 20-day trend, above 50-day trend, positive 60-day momentum, RSI in healthy swing zone, controlled volatility"
+    },
+    {
       "symbol": "AVGO",
-      "score": 58.44,
+      "score": 56.19,
       "recommendation": "Avoid",
       "close": 398.38,
-      "rsi14": 82.55,
-      "momentum_20d": 27.55,
-      "momentum_60d": 15.93,
-      "volume_ratio": 0.29,
+      "rsi14": 87.43,
+      "momentum_20d": 22.84,
+      "momentum_60d": 12.18,
+      "volume_ratio": 0.0,
       "trend_score": 40.0,
       "learning_bonus": -3.12,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, medium trend rising, positive 20-day momentum"
     },
     {
       "symbol": "QQQ",
-      "score": 56.25,
+      "score": 54.19,
       "recommendation": "Avoid",
       "close": 680.84,
-      "rsi14": 59.8,
-      "momentum_20d": 4.59,
-      "momentum_60d": -8.25,
-      "volume_ratio": 0.42,
+      "rsi14": 64.73,
+      "momentum_20d": 3.45,
+      "momentum_60d": -9.17,
+      "volume_ratio": 0.0,
       "trend_score": 32.0,
       "learning_bonus": -0.05,
       "reason": "above 20-day trend, above 50-day trend, short trend rising, positive 20-day momentum, RSI in healthy swing zone"
     },
     {
-      "symbol": "WMT",
-      "score": 50.06,
+      "symbol": "NFLX",
+      "score": 50.64,
       "recommendation": "Avoid",
-      "close": 124.71,
-      "rsi14": 42.69,
-      "momentum_20d": -6.32,
-      "momentum_60d": 19.61,
-      "volume_ratio": 0.61,
+      "close": 65.59,
+      "rsi14": 74.94,
+      "momentum_20d": 6.51,
+      "momentum_60d": -2.19,
+      "volume_ratio": 0.0,
       "trend_score": 32.0,
-      "learning_bonus": 4.62,
-      "reason": "above 20-day trend, above 50-day trend, medium trend rising, positive 60-day momentum, controlled volatility"
-    },
-    {
-      "symbol": "GOOGL",
-      "score": 48.44,
-      "recommendation": "Avoid",
-      "close": 292.91,
-      "rsi14": 56.33,
-      "momentum_20d": 6.53,
-      "momentum_60d": -13.4,
-      "volume_ratio": 0.39,
-      "trend_score": 24.0,
-      "learning_bonus": 0.0,
-      "reason": "above 20-day trend, above 50-day trend, positive 20-day momentum, RSI in healthy swing zone, controlled volatility"
+      "learning_bonus": -2.38,
+      "reason": "above 20-day trend, above 50-day trend, short trend rising, positive 20-day momentum, strong but slightly extended"
     },
     {
       "symbol": "SPY",
-      "score": 45.85,
+      "score": 44.61,
       "recommendation": "Avoid",
       "close": 740.23,
-      "rsi14": 55.65,
-      "momentum_20d": 1.64,
-      "momentum_60d": -3.11,
-      "volume_ratio": 0.54,
+      "rsi14": 59.49,
+      "momentum_20d": 1.0,
+      "momentum_60d": -3.82,
+      "volume_ratio": 0.0,
       "trend_score": 24.0,
       "learning_bonus": -0.88,
       "reason": "above 20-day trend, above 50-day trend, positive 20-day momentum, RSI in healthy swing zone, controlled volatility"
@@ -145,7 +145,7 @@
       "value": 12527.48,
       "pnl": 644.56,
       "pnl_pct": 5.42,
-      "score": 80.45
+      "score": 88.72
     },
     {
       "symbol": "PLTR",
@@ -155,7 +155,7 @@
       "value": 12697.76,
       "pnl": 814.96,
       "pnl_pct": 6.86,
-      "score": 64.71
+      "score": 71.16
     },
     {
       "symbol": "AMZN",
@@ -165,7 +165,7 @@
       "value": 12339.45,
       "pnl": 442.35,
       "pnl_pct": 3.72,
-      "score": 67.92
+      "score": 64.35
     },
     {
       "symbol": "META",
@@ -175,7 +175,7 @@
       "value": 11790.24,
       "pnl": 230.4,
       "pnl_pct": 1.99,
-      "score": 59.79
+      "score": 59.61
     },
     {
       "symbol": "AVGO",
@@ -185,7 +185,7 @@
       "value": 11951.4,
       "pnl": 283.2,
       "pnl_pct": 2.43,
-      "score": 58.44
+      "score": 56.19
     },
     {
       "symbol": "MA",
@@ -195,7 +195,7 @@
       "value": 11653.33,
       "pnl": 265.37,
       "pnl_pct": 2.33,
-      "score": 75.52
+      "score": 76.21
     }
   ],
   "closed_trades": [
